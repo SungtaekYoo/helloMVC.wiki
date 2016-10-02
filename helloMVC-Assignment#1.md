@@ -4,7 +4,7 @@ src에서 Controller는 doLogin, doRegister, doHome 서블릿들이고, Model은
 
 ## 초기화면
 초기화면은 index.jsp에서 실행되며, 이 화면에서의 기능은 login 혹은 register를 할 수 있다. login화면으로 이동할 경우 view폴더의 loginForm을 가지고 있는 페이지로 이동하고, register화면으로 이동할 경우에는 view폴더의 registerForm 페이지로 이동하게 된다.
-
+/Users/minkwonhong/Downloads/registerform.jpg
 ##login화면
 login화면은 ID와 Password를 입력할 수 있고, 이 부분에서 Register되지 않은 아이디를 입력하거나, 비밀번호를 잘못 입력한 경우 로그인 할 수 없다. login에 실패할 경우, 화면은 view폴더의 loginFail로 이동한다. 반대로 성공할 경우에는 해당 아이디로의 로그인이 성공되었음을 나타내는 loginSuccess페이지가 열린다.
 
