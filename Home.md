@@ -1,2 +1,2 @@
-![](helloMVC/helloMVC/captureImage/fillRegister.tiff)
+![](/helloMVC/helloMVC/captureImage/fillRegister.tiff)
 Welcome to the helloMVC wiki!
